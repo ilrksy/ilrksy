@@ -2,7 +2,7 @@
 
 I’m **Muhammad Aidil Asyraf**, a self-taught developer from Malaysia. I build web apps, terminal tools and programming languages. One of my favourite experiments is getting a computer to understand the Kelantanese Malay I hear at home.
 
-[Portfolio](https://ilrksy.com/) · [Projects](#selected-projects) · [Interface studies](#interface-studies) · [Email](mailto:aidilasyraf0928@gmail.com) · [Instagram](https://www.instagram.com/ilrksy._)
+[Portfolio](https://ilrksy.com/) · [Video gallery](https://portfolio.ilrksy.com/gallery.html) · [Projects](#selected-projects) · [Interface studies](#interface-studies) · [Email](mailto:aidilasyraf0928@gmail.com) · [Instagram](https://www.instagram.com/ilrksy._)
 
 ## Selected projects
 
