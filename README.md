@@ -2,15 +2,15 @@
 
 I’m **Muhammad Aidil Asyraf**, a self-taught developer from Malaysia. I build web apps, terminal tools and programming languages. One of my favourite experiments is getting a computer to understand the Kelantanese Malay I hear at home.
 
-[Projects](#selected-projects) · [Interface studies](#interface-studies) · [Email](mailto:aidilasyraf0928@gmail.com) · [Instagram](https://www.instagram.com/ilrksy._)
+[Portfolio](https://ilrksy.com/) · [Projects](#selected-projects) · [Interface studies](#interface-studies) · [Email](mailto:aidilasyraf0928@gmail.com) · [Instagram](https://www.instagram.com/ilrksy._)
 
 ## Selected projects
 
 | Project | What you can do with it | Built with |
 | :--- | :--- | :--- |
 | [**KelateScript**](https://github.com/ilrksy/KelateScript) | Write a program in Kelantanese Malay and compile it to JavaScript. | Node.js · Babel |
-| [**GhostPage**](https://github.com/ilrksy/ghostpage) | Publish a temporary web page that expires after five minutes or up to a day. | Rust · PostgreSQL |
-| [**FieldFlow**](https://github.com/ilrksy/fieldflow) | Turn construction site notes into a daily report and flag variations for review. | Rust · SQLite |
+| [**GhostPage**](https://github.com/ilrksy/ghostpage) · [Demo](https://ghost.ilrksy.com/) | Publish a temporary web page that expires after five minutes or up to a day. | Rust · PostgreSQL |
+| [**FieldFlow**](https://github.com/ilrksy/fieldflow) · [Demo](https://fieldflow.ilrksy.com/) | Turn construction site notes into a daily report and flag variations for review. | Rust · SQLite |
 | [**ilrmuzika**](https://github.com/ilrksy/ilrmuzika) | Play music and watch a live spectrum visualizer in the terminal. | C++17 · miniaudio |
 | [**LoghatOS**](https://github.com/ilrksy/LoghatOs) | Explore a Linux workspace with commands and tools in Malaysian dialects. | Linux · Python |
 
