@@ -1,4 +1,4 @@
-![Mix Tape](https://www.gitskins.com/api/section/mix-tape?username=ilrksy&mode=dark&v=2026-11-11&pv=eOFS1AnWpuQCmwWu)
+![Mix Tape](https://www.gitskins.com/api/section/mix-tape?username=ilrksy&mode=dark&v=2026-11-11&eOFS1AnWpuQCmwWu)
 
 ![About](https://www.gitskins.com/api/section/tape-about?username=ilrksy&mode=dark&v=2026-11-11&pv=eOFS1AnWpuQCmwWu)
 
