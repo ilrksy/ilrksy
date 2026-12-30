@@ -6,4 +6,4 @@
 
 ![Stack](https://www.gitskins.com/api/section/tape-stack?username=ilrksy&mode=dark)
 
-![Log](https://www.gitskins.com/api/section/tape-log?username=ilrksy&mode=dark)
+![Log](https://www.gitskins.com/api/section/tape-logusername=ilrksy)
